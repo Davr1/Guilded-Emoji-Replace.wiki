@@ -1,7 +1,3 @@
-Table of contents
-- [Example CSS](#example-css)
-  - [:root](#root)
-  - [ReactionIcon-image](#reactionicon-image)
 # Example CSS
 ```css
 :root {
