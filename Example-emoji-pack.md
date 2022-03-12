@@ -1,4 +1,8 @@
-## Example CSS
+Table of contents
+- [Example CSS](#example-css)
+  - [:root](#root)
+  - [ReactionIcon-image](#reactionicon-image)
+# Example CSS
 ```css
 :root {
     --sheet_emoji_size: 8;
