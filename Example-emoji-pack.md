@@ -32,7 +32,7 @@
 # Creating an emoji pack programatically
 
 ## Getting the emoji codes
-For this, you will need to use an external dataset, as the Guilded source code ([https://www.guilded.gg/5aac053c/StockReactions.js](guilded.gg/5aac053c/StockReactions.js)) does not include codepoints. I recommend [iamcal/emoji-data/master/emoji.json](https://raw.githubusercontent.com/iamcal/emoji-data/master/emoji.json) and [Discord's source](https://canary.discord.com/assets/4187d3dd602e48db3f88.js). These two should cover most of the emojis names and codepoints, if not, try replacing strings such as "female" for "woman", "male" for "man", "--skin-tone" for " tone", "-" for " ", "_" for " ".\
+For this, you will need to use an external dataset, as the Guilded source code ([guilded.gg/5aac053c/StockReactions.js](https://www.guilded.gg/5aac053c/StockReactions.js)) does not include codepoints. I recommend [iamcal/emoji-data/master/emoji.json](https://raw.githubusercontent.com/iamcal/emoji-data/master/emoji.json) and [Discord's source](https://canary.discord.com/assets/4187d3dd602e48db3f88.js). These two should cover most of the emojis names and codepoints, if not, try replacing strings such as "female" for "woman", "male" for "man", "--skin-tone" for " tone", "-" for " ", "_" for " ".\
 Here's a modified json with additional data which I made for this project: [githubusercontent.com/Davr1/239d0fe737bdb50fc84750c33a3d1d22/raw/emojis.json](https://gist.githubusercontent.com/Davr1/239d0fe737bdb50fc84750c33a3d1d22/raw/emojis.json)
 
 ## Generating an emoji sheet
